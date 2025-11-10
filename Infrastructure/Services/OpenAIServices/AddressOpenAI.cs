@@ -6,7 +6,7 @@ using OpenAI.Chat;
 public class AddressOpenAI : IAddressOpenAI
 {
     private readonly string API_TOKEN = Environment.GetEnvironmentVariable("OPENAI_API_TOKEN");
-    private const string apiUrl = "https://models.inference.ai.azure.com";
+    private string apiUrl = Environment.GetEnvironmentVariable("OPENAI_STRING");
 
     public async Task<List<string>> AskAI(string userInput)
     {
